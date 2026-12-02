@@ -1,6 +1,6 @@
 # **Tic Tac Toe**
 
-![lint-proof](images/lint-proof.png)
+![lint-proof](images/app-preview.png)
 
 What I have created here is a simple tic tac toe web app using an HTML, CSS, and JavaScript tech stack. It takes in a user click input and returns a single-letter output, switching between X and O continuously until a three-in-a-row appears. After we are done playing, there is a restart button to restart the game.
 
@@ -21,6 +21,6 @@ Overall, the common notion leads to creating an explicit win condition where if 
 # Code Quality
 
 The code quality is examined through static analysis via ESLint run on the root of the codebase, which tests the codebase against various code quality metrics and returns no flags, therefore proving the codebase to be well-optimised.  
-![app-preview](images/app-preview.png)
+![app-preview](images/lint-proof.png)
 
 The code has also been confirmed to not have any dead codes nor duplicates, which maintains efficiency.
