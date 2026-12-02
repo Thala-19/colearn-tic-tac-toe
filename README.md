@@ -18,6 +18,8 @@ As a result, I searched up references from YouTube and other websites. The refer
 
 Overall, the common notion leads to creating an explicit win condition where if the cells are filled with said winning conditions the game will return a status display of which side had won. Because the first two references gave a dedicated treatment to handling X and O, the methods could prove to be computationally heavier. The last one is therefore more appealing as it offers a universal approach and shorter lines of code while keeping the solutions similar.
 
+Additionally, there was a possibility of using Tailwind CSS, but it was deliberately avoided due to keeping the overall tidiness and modularity of the code.
+
 # Code Quality
 
 The code quality is examined through static analysis via ESLint run on the root of the codebase, which tests the codebase against various code quality metrics and returns no flags, therefore proving the codebase to be well-optimised.  
